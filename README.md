@@ -20,6 +20,15 @@ Only available in MSVC (2022), `C:\Program Files\Microsoft Visual Studio\2022\Co
 their page tells how to set them up once).
 The exes go to `out/pint35` and `out/pint40`, and into one zip for each, as in the releases.
 
+### Windows XP on ARM64
+
+`A64=path/to/a64.sh ./pint.sh arm64` builds all the games for Windows XP on ARM64 with Microsoft C
+for ARM64, through `tools/apps64/a64.sh` of [PiXPSP1](https://github.com/danifunker/PiXPSP1)
+(a port of Windows XP SP1 to ARM64, for the Raspberry Pi 4 and QEMU). That needs the kit of a
+PiXPSP1 ARM64 build: XP's ARM64 headers, import libraries and msvcrt.dll (its `APPS64.md` tells how).
+The games need no source change. The exes go to `out/arm64` and into `out/ntgames-arm64.zip`.
+Built, not run yet.
+
 ### IA64
 
 Win7 SDK only (not Visual Studio), use `setenv /ia64 /2008 /release`
